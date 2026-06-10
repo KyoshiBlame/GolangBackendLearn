@@ -1,0 +1,1 @@
+ALTER TABLE users ADD CONSTRAINT user_phone_phone_number_unique UNIQUE (phone_number)

@@ -1,0 +1,2 @@
+ALTER TABLE users
+ADD COLUMN about_myself VARCHAR(1000)
